@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnovaLink</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="contenedor-imgH">
+            <img src="/IMG/InnovaLink - White.png" alt="InnovaLink logo" class="imagen-logoH">
+        </div>
+        <nav>
+            <a href="mainPageU.html" class="enlace-nav">Menu Principal</a>
+            <a href="profilesPage.html" class="enlace-nav" style="color: #050816;">Ver Perfiles</a>
+            <a href="searchProfilesPage.html" class="enlace-nav">Buscar Perfiles</a>
+            <a href="messagesPage.html" class="enlace-nav">Mensajes</a>
+            <a href="notificationsPage.html" class="enlace-nav">Notificaciones</a>   
+        </nav>
+        <div class="contenedor-cerrarSesion">
+            <button id = "boton-cerrarSesion" class="boton-cerrarSesion" onclick="CerrarSesion()">Cerrar Sesión</button>
+        </div>
+    </header>
+    <div class="contenedor-mainPerfiles">
+        <div id="contenedor-catalogo" class = "contenedor-perfiles"></div>
+        <div class="contenedor-pags">   
+            <button id="btn-anterior" class="btn-paginas"><<</button>
+            <div id="numeros-pagina" class="contenedor-numeros"></div>
+            <button id="btn-siguiente" class="btn-paginas">>></button>
+        </div>
+    </div>
+    <footer>
+        <div style="font-size: 22px;
+                    color: #94999e;">
+            <p>© 2026 Ixion Systems</p>
+        </div>
+        <div>
+            <img src="/IMG/Ixion Systems NAMELOGO.png" alt="logo Ixion Systems" class="imgModulo2">
+        </div>
+        <div class="contenedor-redes">
+            <a href="x.com" class="enlace-icono"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="instagram.com" class="enlace-icono"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/Ixion-Systems" class="enlace-icono"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+    <script src="/JS/app.js"></script>
+</body>
+</html>
