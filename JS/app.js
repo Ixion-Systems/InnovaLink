@@ -2,7 +2,10 @@ let paginaActual = 1;
 const perfilesPorPagina = 30;
 let contenedorActivo = '';
 
-async function validarAccesoMariaDB(user, pass) {
+async function validarAccesoMariaDB() {
+    const inputs = document.querySelectorAll('.input-estilo1');
+    const user = inputs[0].value;
+    const pass = inputs[1].value;
     const API_URL = 'http://localhost:8080/login'; 
     
     try {
