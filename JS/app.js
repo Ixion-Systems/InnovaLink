@@ -2,14 +2,61 @@ let paginaActual = 1;
 const perfilesPorPagina = 30;
 let contenedorActivo = '';
 
-function simularConsulta() {
-    const boton = document.getElementById('boton-ingreso');
-    boton.style.opacity = "0.7"; 
-    boton.style.cursor = "wait"; 
+async function validarAccesoMariaDB(user, pass) {
+    const API_URL = 'http://localhost:8080/login'; 
     
-    setTimeout(() => {
-        window.location.href = 'mainPageU.html'; 
-    }, 2000); 
+    try {
+        const respuesta = await fetch(API_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ username: user, password: pass })
+        });
+        return await respuesta.json(); 
+    } catch (error) {
+        console.error("Error de conexión:", error);
+        return { success: false, message: "Error de red" };
+    }
+}
+
+async function registrarUsuario() {
+    const inputs = document.querySelectorAll('.input-estilo1');
+    const nombre = inputs[0].value;
+    const password = inputs[1].value;
+
+    const combo = document.querySelector('.comboF');
+    const tipoUsuario = combo.value;
+
+    const idRol = (tipoUsuario === "Emprendedor") ? 1 : 2;
+
+    if (!nombre || !password) {
+        alert("Por favor, completa todos los campos.");
+        return;
+    }
+    const datos = {
+        nombre: nombre,
+        password: password,
+        idRol: idRol
+    };
+
+    try {
+        const respuesta = await fetch('http://localhost:8080/registro', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(datos)
+        });
+
+        if (respuesta.ok) {
+            const texto = await respuesta.text();
+            alert("Respuesta del servidor: " + texto);
+        } else {
+            alert("Error al registrar. El servidor respondió con un error.");
+        }
+    } catch (error) {
+        console.error("Error de conexión:", error);
+        alert("No se pudo conectar con el servidor. Asegurate de que NetBeans esté corriendo.");
+    }
 }
 
 function CerrarSesion() {
