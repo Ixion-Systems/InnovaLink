@@ -1,0 +1,20 @@
+# Ignorar archivos compilados de Java
+*.class
+
+# Ignorar carpetas de compilación de NetBeans / Java
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/target/
+/bin/
+
+# Ignorar configuraciones privadas del IDE
+nbproject/private/
+.vscode/
+.idea/
+*.iml
+
+# Ignorar archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db

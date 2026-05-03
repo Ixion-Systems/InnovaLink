@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnovaLink</title>
+    <link rel="stylesheet" href="/FrontEnd/CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="contenedor-imgH">
+            <img src="/FrontEnd/IMG/InnovaLink - White.png" alt="InnovaLink logo" class="imagen-logoH">
+        </div>
+        <nav>
+            <a href="mainPageU.html" class="enlace-nav">Menu Principal</a>
+            <a href="profilesPageU.html" class="enlace-nav">Ver Perfiles</a>
+            <a href="searchProfilesPageU.html" class="enlace-nav">Buscar Perfiles</a>
+            <a href="messagesPageU.html" class="enlace-nav">Mensajes</a>
+            <a href="notificationsPageU.html" class="enlace-nav">Notificaciones</a>   
+        </nav>
+        <div class="contenedor-cerrarSesion">
+            <button id = "boton-cerrarSesion" class="boton-cerrarSesion" onclick="CerrarSesion()">Cerrar Sesión</button>
+        </div>
+    </header>
+    <div class = "contenedor-crearPerfil">
+        <div class = "contenedor-infoPerfil">
+            <h2>aca va el nombre del emprendedor</h2>
+            <div class = "contenedor-datos">
+                <div class = "contenedor-datos-izq">
+                    <p id = "emprendimiento">Emprend: </p>
+                    <p id = "rubro">Rubro: </p>
+                    <p>Descripción: </p>
+                    <p id = "descripcion"></p>
+                </div>
+                <div class = "contenedor-datos-der">
+                    <p id = "email">Email: </p>
+                    <p id = "telefono">Teléfono: </p>
+                    <p>Enviar Mensaje:</p>
+                    <textarea name="mensaje" id="text-mensaje" placeholder="Escribe tu mensaje aquí..."></textarea>
+                    <div class = "contenedor-btnEnviarMensaje">
+                        <button id = "btn-enviarMensaje" class = "btnEnviarMensaje" onclick = "enviarMensaje()">Enviar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <footer>
+        <div style="font-size: 22px;
+                    color: #94999e;">
+            <p>© 2026 Ixion Systems</p>
+        </div>
+        <div>
+            <img src="/FrontEnd/IMG/Ixion Systems NAMELOGO.png" alt="logo Ixion Systems" class="imgModulo2">
+        </div>
+        <div class="contenedor-redes">
+            <a href="x.com" class="enlace-icono"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="instagram.com" class="enlace-icono"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/Ixion-Systems" class="enlace-icono"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+    <script src="/FrontEnd/JS/app.js"></script>
+</body>
+</html>

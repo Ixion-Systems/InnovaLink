@@ -96,7 +96,7 @@ footer{
     display: flex;
     height: 90vh;  
     padding: 50px; 
-    background-image: url('/IMG/fondo1.png');  
+    background-image: url('/FrontEnd/IMG/fondo1.png');  
     background-repeat: no-repeat;
     background-position: center; 
     background-size: cover;
@@ -206,7 +206,7 @@ footer{
     align-items: center;
     height: 90vh;  
     padding: 50px; 
-    background-image: url('/IMG/fondo2.png');  
+    background-image: url('/FrontEnd/IMG/fondo2.png');  
     background-repeat: no-repeat;
     background-position: center; 
     background-size: cover;
@@ -343,7 +343,7 @@ footer{
 }
 
 .contenedor-main{
-    background-image: url(/IMG/fondo3.png);
+    background-image: url('/FrontEnd/IMG/fondo3.png');
     padding: 100px 85px;
     height: 55vh;
     background-repeat: no-repeat;
@@ -426,7 +426,7 @@ footer{
 /*Profiles Page*/
 
 .contenedor-mainPerfiles{
-    background-image: url(/IMG/fondo3.png);
+    background-image: url('/FrontEnd/IMG/fondo3.png');
     padding: 55px 55px;
     min-height: 65vh;
     background-repeat: repeat;
@@ -580,13 +580,118 @@ footer{
     box-shadow: 0 4px 12px rgba(51, 65, 85, 0.2);
 }
 
+/*Profile Info Page*/
+
+.contenedor-infoPerfil{
+    width: 750px;
+    height: 500px;
+    background-color: rgba(32, 42, 56, 0.8);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: "Antic", sans-serif;
+    font-weight: normal;
+    font-style: normal;
+}
+
+.contenedor-infoPerfil h2 {
+    margin: 0;
+    margin-bottom: 10px;
+    font-size: 38px;
+    font-weight: normal;
+}
+
+.contenedor-infoPerfil p {
+    margin: 0;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.contenedor-datos{ 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.contenedor-datos-izq{
+    width: 300px;
+    height: 360px;
+    padding: 20px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.contenedor-datos-der{
+    width: 300px;
+    height: 360px;
+    background-color: #111827;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 20px;
+}
+
+.contenedor-datos-der textarea{
+    width: 280px;
+    height: 150px;
+    background-color: #334155;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-family: "Antic", sans-serif;
+    font-weight: normal;    
+    font-style: normal;
+    font-size: 18px;
+    padding: 10px;
+    resize: none;
+}
+
+.contenedor-btnEnviarMensaje{
+    width: 280px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.btnEnviarMensaje{ 
+    width: 170px;
+    height: 40px;
+    background-color: #94A3B8;
+    color: black;
+    border-radius: 10px;
+    border: none;
+    font-family: "Antic", sans-serif;
+    font-weight: normal;    
+    font-style: normal;
+    font-size: 22px;
+}
+
+.btnEnviarMensaje:hover{
+    background-color: rgba(52, 77, 114, 1);
+    color: white;
+}
+
 /*Create Profile Page*/
 
 .contenedor-crearPerfil{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url(/IMG/fondo3.png);
+    background-image: url('/FrontEnd/IMG/fondo3.png');
     height: 80vh;
     background-repeat: no-repeat;
     background-position: center; 

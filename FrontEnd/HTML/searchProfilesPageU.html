@@ -1,30 +1,33 @@
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>InnovaLink</title>
-    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="/FrontEnd/CSS/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
     <header>
         <div class="contenedor-imgH">
-            <img src="/IMG/InnovaLink - White.png" alt="InnovaLink logo" class="imagen-logoH">
+            <img src="/FrontEnd/IMG/InnovaLink - White.png" alt="InnovaLink logo" class="imagen-logoH">
         </div>
         <nav>
             <a href="mainPageU.html" class="enlace-nav">Menu Principal</a>
             <a href="profilesPageU.html" class="enlace-nav">Ver Perfiles</a>
-            <a href="searchProfilesPageU.html" class="enlace-nav">Buscar Perfiles</a>
+            <a href="searchProfilesPageU.html" class="enlace-nav" style="color: #050816;">Buscar Perfiles</a>
             <a href="messagesPageU.html" class="enlace-nav">Mensajes</a>
-            <a href="notificationsPageU.html" class="enlace-nav">Notificaciones</a>   
+            <a href="notificationsPageU.html" class="enlace-nav">Notificaciones</a>
         </nav>
         <div class="contenedor-cerrarSesion">
             <button id = "boton-cerrarSesion" class="boton-cerrarSesion" onclick="CerrarSesion()">Cerrar Sesión</button>
         </div>
     </header>
     <div class="contenedor-mainPerfiles">
-        <div id="contenedor-catalogo" class = "contenedor-perfiles"></div>
+        <div class="contenedor-busqueda">
+            <input type="text" id="input-busqueda" class="barra-busqueda" placeholder="Buscar perfil por nombre..." oninput="filtrarPerfiles()">
+        </div>
+        <div id="contenedor-resultados" class = "contenedor-perfiles"></div>
         <div class="contenedor-pags">   
             <button id="btn-anterior" class="btn-paginas"><<</button>
             <div id="numeros-pagina" class="contenedor-numeros"></div>
@@ -37,7 +40,7 @@
             <p>© 2026 Ixion Systems</p>
         </div>
         <div>
-            <img src="/IMG/Ixion Systems NAMELOGO.png" alt="logo Ixion Systems" class="imgModulo2">
+            <img src="/FrontEnd/IMG/Ixion Systems NAMELOGO.png" alt="logo Ixion Systems" class="imgModulo2">
         </div>
         <div class="contenedor-redes">
             <a href="x.com" class="enlace-icono"><i class="fa-brands fa-x-twitter"></i></a>
@@ -45,6 +48,6 @@
             <a href="https://github.com/Ixion-Systems" class="enlace-icono"><i class="fa-brands fa-github"></i></a>
         </div>
     </footer>
-    <script src="/JS/app.js"></script>
+    <script src="/FrontEnd/JS/app.js"></script>
 </body>
 </html>
