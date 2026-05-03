@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>InnovaLink</title>
+</head>
+<body>
+    <header>
+        <div class="contenedor-imgH">
+            <img src="/IMG/InnovaLink - White.png" alt="InnovaLink logo" class="imagen-logoH">
+        </div>
+        <nav>
+            <a href="mainPageE.html" class="enlace-nav" style="color: #050816;">Menu Principal</a>
+            <a href="createProfileE.html" class="enlace-nav">Crear Perfil</a>
+            <a href="editProfileE.html" class="enlace-nav">Editar Perfil</a>
+            <a href="messagesPage.html" class="enlace-nav">Mensajes</a>
+            <a href="notificationsPage.html" class="enlace-nav">Notificaciones</a>
+        </nav>
+        <div class="contenedor-cerrarSesion">
+            <button id = "boton-cerrarSesion" class="boton-cerrarSesion" onclick="CerrarSesion()">Cerrar Sesión</button>
+        </div>
+    </header>
+    <div class="contenedor-main">
+        <div class="contenedor-grid-main">
+            <div class="tarjeta-version">
+                <p style="font-size: 22px;">Versión 1.0</p>
+                <p>En esta version se creo el primer mock up del sistema!</p>
+            </div>
+            <div class="tarjeta-nota">
+                <p style="font-size: 22px;">Nota del Desarrollador</p>
+                <p>Solo incluye LogIn y Sign Up</p>
+            </div>
+            <div class="tarjeta-mejoras">
+                <p style="font-size: 22px;">Mejoras</p>
+                <p>Próximas mejoras en desarrollo</p>
+            </div>
+            <div class="tarjeta-proyectos">
+                <p style="font-size: 22px; margin-bottom: 20px;">Proyectos recientes logrados con ayuda de InnovaLink</p>
+                <div class = "contenedor-proyectos-grid">
+                    <div class = "proyectos-arb-izq">
+                        <p>Audax A1</p>
+                        <p>Auriculares Inalámbricos con Cancelación de Ruido y Batería de Larga Duración</p>
+                    </div>
+                    <div class = "proyectos-abj-izq">
+                        <p>Revamp - A1 Onyx</p>
+                        <p>Mouse Inalambrico hergonomico con Software de Personalización</p>
+                    </div>
+                    <div class = "proyectos-arb-der">
+                        <img src="/IMG/Audax A1.png" alt="audax A1" class="imgProyecto">
+                    </div>
+                    <div class = "proyectos-abj-der">
+                        <img src="/IMG/Revamp - A1 Onyx.png" alt="revamp A1 Onyx" class="imgProyecto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div style="font-size: 22px;
+                    color: #94999e;">
+            <p>© 2026 Ixion Systems</p>
+        </div>
+        <div>
+            <img src="/IMG/Ixion Systems NAMELOGO.png" alt="logo Ixion Systems" class="imgModulo2">
+        </div>
+        <div class="contenedor-redes">
+            <a href="x.com" class="enlace-icono"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="instagram.com" class="enlace-icono"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/Ixion-Systems" class="enlace-icono"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+    <script src="/JS/app.js"></script>
+</body>
+</html>

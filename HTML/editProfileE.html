@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>InnovaLink</title>
+</head>
+<body>
+    <header>
+        <div class="contenedor-imgH">
+            <img src="/IMG/InnovaLink - White.png" alt="InnovaLink logo" class="imagen-logoH">
+        </div>
+        <nav>
+            <a href="mainPageE.html" class="enlace-nav">Menu Principal</a>
+            <a href="createProfileE.html" class="enlace-nav" style="color: #050816;">Crear Perfil</a>
+            <a href="editProfileE.html" class="enlace-nav">Editar Perfil</a>
+            <a href="messagesPage.html" class="enlace-nav">Mensajes</a>
+            <a href="notificationsPage.html" class="enlace-nav">Notificaciones</a>
+        </nav>
+        <div class="contenedor-cerrarSesion">
+            <button id = "boton-cerrarSesion" class="boton-cerrarSesion" onclick="CerrarSesion()">Cerrar Sesión</button>
+        </div>
+    </header>
+    <div class="contenedor-crearPerfil">
+        <div class="contenedor-formularioC">
+            <h2>Editar Perfil</h2>
+            <div class = "contenedor-inputs-crearPerfil">
+                <div class="inputN">
+                    <p>Nombre</p>
+                    <input type="text" class="inputs-estiloC" placeholder="Ingrese su nombre">
+                </div>
+                <div class="inputE">
+                    <p>Correo Electrónico</p>
+                    <input type="email" class="inputs-estiloC" placeholder="Ingrese su correo electrónico">
+                </div>
+                <div class="inputR">
+                    <p>Rubro</p>
+                    <input type="text" class="inputs-estiloC" placeholder="Ingrese su rubro">
+                </div>
+                <div class="inputT">
+                    <p>Teléfono</p>
+                    <input type="tel" class="inputs-estiloC" placeholder="Ingrese su teléfono">
+                </div>
+                <div class="inputD">
+                    <p>Descripción</p>
+                    <textarea class="inputs-estiloC" style="height: 120px; resize: none;" placeholder="Ingrese una descripción"></textarea>
+                </div>
+                <div class = "checkbox">
+                    <input type="checkbox" class = "checkbox-estilo" id = "terminos">
+                    <p style="font-size: 18px; margin: 0; color: white;">Al editar el perfil aceptas que tus datos de contacto sean de dominio publico</p>
+                </div>
+                <div class="contenedor-btnCrear">
+                    <button id = "btn-crear" class = "botonCrear" onclick = "editarPerfil()">Editar Perfil</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div style="font-size: 22px;
+                    color: #94999e;">
+            <p>© 2026 Ixion Systems</p>
+        </div>
+        <div>
+            <img src="/IMG/Ixion Systems NAMELOGO.png" alt="logo Ixion Systems" class="imgModulo2">
+        </div>
+        <div class="contenedor-redes">
+            <a href="x.com" class="enlace-icono"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="instagram.com" class="enlace-icono"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/Ixion-Systems" class="enlace-icono"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+    <script src="/JS/app.js"></script>
+</body>
+</html>

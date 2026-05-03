@@ -79,6 +79,17 @@ footer{
     text-decoration: none; 
 }
 
+.contenedor-imgWIP{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgWIP{
+    width: 450px;
+    height: 450px;
+}
+
 /*welcomePage*/
 
 .contenedorP1{
@@ -567,4 +578,163 @@ footer{
 .barra-busqueda:focus {
     border-color: #334155;
     box-shadow: 0 4px 12px rgba(51, 65, 85, 0.2);
+}
+
+/*Create Profile Page*/
+
+.contenedor-crearPerfil{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(/IMG/fondo3.png);
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-position: center; 
+    background-size: cover;
+}   
+
+.contenedor-formularioC{
+    width: 900px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(32, 42, 56, 0.8);
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+    font-family: "Antic", sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 22px;
+}
+
+.contenedor-formularioC h2 {
+    margin: 0;
+    margin-bottom: 10px;
+    font-size: 38px;
+    font-weight: normal;
+}
+
+.contenedor-inputs-crearPerfil{
+    display: grid;
+    grid-template-columns: 400px 400px;
+    grid-template-rows: repeat(4, 90px);
+    grid-template-areas: 
+        "inputN inputE"
+        "inputR inputT"
+        "inputD checkbox"
+        "inputD botonCrear";
+    gap: 20px;
+    width: 830px;
+    height: 380px;
+}
+
+.contenedor-inputs-crearPerfil p {
+    margin: 0;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.inputN{
+    grid-area: inputN;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.inputE{
+    grid-area: inputE;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.inputR{
+    grid-area: inputR;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.inputT{
+    grid-area: inputT;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.inputD{
+    grid-area: inputD;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.checkbox{
+    grid-area: checkbox;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+.checkboc-estilo{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    background-color: #D9D9D9;
+    border-radius: 5px;
+    border: none;
+}
+
+.contenedor-btnCrear{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.botonCrear{
+    grid-area: botonCrear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    height: 50px;
+    background-color: rgba(148, 163, 184, 1);
+    color: black;
+    border-radius: 10px;
+    border: none;
+    font-family: "Antic", sans-serif;
+    font-weight: normal;    
+    font-style: normal;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.botonCrear:hover{
+    background-color: rgba(58, 63, 70, 1);
+    color: white;
+}
+
+.inputs-estiloC{
+    width: 380px;
+    height: 50px;
+    background-color: #050816;
+    color: rgb(153, 153, 153);
+    border-radius: 10px;
+    border: none;
+    font-family: "Antic", sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 22px;
+    padding: 10px;
 }
