@@ -14,9 +14,28 @@ async function validarAccesoMariaDB() {
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ username: user, password: pass })
         });
-        return await respuesta.json(); 
+        
+        const datos = await respuesta.json(); 
+        
+        if (datos.success === true) {
+            
+            if (datos.idRol === 1) {
+                // Es un Emprendedor
+                window.location.href = "mainPageE.html";
+            } else if (datos.idRol === 2) {
+                // Es un Usuario Común
+                window.location.href = "mainPageU.html";
+            }
+            
+        } else {
+            alert(datos.mensaje); 
+        }
+
+        return datos; 
+        
     } catch (error) {
         console.error("Error de conexión:", error);
+        alert("No se pudo conectar con el servidor. Verifica que NetBeans esté corriendo.");
         return { success: false, message: "Error de red" };
     }
 }
@@ -53,6 +72,11 @@ async function registrarUsuario() {
         if (respuesta.ok) {
             const texto = await respuesta.text();
             alert("Respuesta del servidor: " + texto);
+            if (idRol === 1) {
+                window.location.href = "mainPageE.html";
+            } else {
+                window.location.href = "mainPageU.html";
+            }
         } else {
             alert("Error al registrar. El servidor respondió con un error.");
         }
@@ -409,7 +433,7 @@ if (document.getElementById('contenedor-catalogo')) {
 
 function abrirPerfil(idPerfil) {
     alert("Abriendo datos de: " + idPerfil);
-    
+    window.location.href = "profileInfoPageU.html?id=" + idPerfil;
 }
 
 function renderizarTarjetas(listaDePerfiles, contenedorId) {
@@ -513,4 +537,18 @@ function actualizarBotonesPaginacion(listaCompleta) {
             window.scrollTo(0, 0);
         }
     };
+}
+
+//-----SECCION DE PERFIL EMPRENDEDOR-----
+
+function crearPerfil() { 
+    alert("¡Perfil creado con éxito!");
+
+    window.location.href = "mainPageE.html"; 
+}
+
+function editarPerfil() { 
+    alert("¡Perfil editado con éxito!");
+
+    window.location.href = "mainPageE.html"; 
 }

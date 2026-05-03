@@ -1,4 +1,4 @@
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -14,20 +14,17 @@
         </div>
         <nav>
             <a href="mainPageU.html" class="enlace-nav">Menu Principal</a>
-            <a href="profilesPage.html" class="enlace-nav">Ver Perfiles</a>
-            <a href="searchProfilesPage.html" class="enlace-nav" style="color: #050816;">Buscar Perfiles</a>
-            <a href="messagesPage.html" class="enlace-nav">Mensajes</a>
-            <a href="notificationsPage.html" class="enlace-nav">Notificaciones</a>
+            <a href="profilesPageU.html" class="enlace-nav">Ver Perfiles</a>
+            <a href="searchProfilesPageU.html" class="enlace-nav">Buscar Perfiles</a>
+            <a href="messagesPageU.html" class="enlace-nav">Mensajes</a>
+            <a href="notificationsPageU.html" class="enlace-nav">Notificaciones</a>   
         </nav>
         <div class="contenedor-cerrarSesion">
             <button id = "boton-cerrarSesion" class="boton-cerrarSesion" onclick="CerrarSesion()">Cerrar Sesión</button>
         </div>
     </header>
     <div class="contenedor-mainPerfiles">
-        <div class="contenedor-busqueda">
-            <input type="text" id="input-busqueda" class="barra-busqueda" placeholder="Buscar perfil por nombre..." oninput="filtrarPerfiles()">
-        </div>
-        <div id="contenedor-resultados" class = "contenedor-perfiles"></div>
+        <div id="contenedor-catalogo" class = "contenedor-perfiles"></div>
         <div class="contenedor-pags">   
             <button id="btn-anterior" class="btn-paginas"><<</button>
             <div id="numeros-pagina" class="contenedor-numeros"></div>
