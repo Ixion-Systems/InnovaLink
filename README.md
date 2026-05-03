@@ -1,4 +1,6 @@
-![Logo de InnovaLink](FrontEnd/IMG/InnovaLink - White.png)
+<p align="center">
+  <img src="FrontEnd/IMG/InnovaLink - White.png" alt="Logo InnovaLink" width="300"/>
+</p>
 
 # InnovaLink 🚀
 > **Conectando el talento emprendedor con el capital inteligente.**
