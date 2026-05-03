@@ -32,7 +32,7 @@ El proyecto utiliza una arquitectura **Full-Stack** moderna y robusta:
 ├── 📁 BackEnd/       # Servidor Java, lógica de API y librerías (.jar)
 ├── 📁 DataBase/      # Scripts SQL y Procedimientos Almacenados
 └── 📄 .gitignore      # Archivos excluidos del control de versiones
-
+```
 ---
 
 <div align="center">
